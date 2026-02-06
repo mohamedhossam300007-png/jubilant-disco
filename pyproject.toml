@@ -1,0 +1,20 @@
+[project]
+name = "ai-guardian"
+version = "0.2.0"
+description = "Ethical AI safety and hallucination scanner with gray-zone safe evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ai-guardian-demo = "ai_guardian.demo_run:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
